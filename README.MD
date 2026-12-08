@@ -1,2 +1,1 @@
-https://chatgpt.com/share/6b04e57a-b490-83e8-bdc5-b1b064b32763
-
+https://platinum-steed-cd2.notion.site/CNS-Lab-42de38d3777781ab9a41f0e828777987?source=copy_link
